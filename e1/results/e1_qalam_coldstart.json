@@ -1,0 +1,7 @@
+{
+ "what": "qalam 0.1.3 opening cost for the hardest volume (rawaei_01_613, 237 pages) in a fresh process; page text is then instant (0.0000 CPU s per page)",
+ "runs_cpu_seconds_open": {"fresh process": 8.493, "fresh process, after pymupdf.open": 6.816, "benchmark call sequence, fresh process": 6.102},
+ "same_process_second_open_cpu_seconds": 1.088,
+ "amortised_cpu_seconds_per_page_cold": [0.026, 0.036],
+ "note": "light runner (50% CPU quota): wall time about twice the CPU time. In the batch benchmark (e1_cost_bench.json) the volume came after 16 others in one process and opened in about 0.9 s: qalam evidently caches work across documents. Measured 2026-10-28 by the commands in commands.log."
+}

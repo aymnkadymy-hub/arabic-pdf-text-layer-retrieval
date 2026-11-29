@@ -1,0 +1,46 @@
+{
+ "QC": {
+  "n": 737,
+  "P7a": 0.9742,
+  "P7": 0.9593,
+  "P1": 0.9851,
+  "per_work_P7a": {
+   "abduh": 0.9916,
+   "hikam-sharh": 1.0,
+   "nahj-subhi": 0.8974,
+   "rawaei": 1.0,
+   "tuhfat-alalim": 0.9875,
+   "tustari-bahj": 0.9693
+  },
+  "P1_vs_P7a_works_better_tied_worse": [
+   4,
+   2,
+   0
+  ],
+  "P1_only": 14,
+  "P7a_only": 6,
+  "p": 0.11531829833984375
+ },
+ "Q8": {
+  "n": 716,
+  "P7a": 0.9399,
+  "P7": 0.9302,
+  "P1": 0.9888,
+  "per_work_P7a": {
+   "abduh": 0.9487,
+   "hikam-sharh": 0.9744,
+   "nahj-subhi": 0.8485,
+   "rawaei": 0.9714,
+   "tuhfat-alalim": 0.9737,
+   "tustari-bahj": 0.9327
+  },
+  "P1_vs_P7a_works_better_tied_worse": [
+   6,
+   0,
+   0
+  ],
+  "P1_only": 35,
+  "P7a_only": 0,
+  "p": 5.820766091346741e-11
+ }
+}

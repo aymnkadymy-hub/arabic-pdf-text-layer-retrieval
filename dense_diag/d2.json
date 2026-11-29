@@ -1,0 +1,26 @@
+{
+ "P0only|P0": {
+  "pages": 22,
+  "share_absent": 0.0445
+ },
+ "P0only|P1": {
+  "pages": 22,
+  "share_absent": 0.0327
+ },
+ "other|P0": {
+  "pages": 169,
+  "share_absent": 0.0407
+ },
+ "other|P1": {
+  "pages": 169,
+  "share_absent": 0.0314
+ },
+ "P1only|P0": {
+  "pages": 6,
+  "share_absent": 0.0395
+ },
+ "P1only|P1": {
+  "pages": 6,
+  "share_absent": 0.0326
+ }
+}

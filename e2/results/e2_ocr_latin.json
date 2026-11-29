@@ -1,0 +1,60 @@
+{
+ "per_pdf": {
+  "bahj_07_773": {
+   "araeng": 3.79,
+   "ara": 0.0
+  },
+  "bahj_09_784": {
+   "araeng": 5.47,
+   "ara": 0.0
+  },
+  "bahj_11_761": {
+   "araeng": 4.58,
+   "ara": 0.0
+  },
+  "bahj_13_771": {
+   "araeng": 4.07,
+   "ara": 0.0
+  },
+  "bahj_14_785": {
+   "araeng": 4.91,
+   "ara": 0.0
+  },
+  "hikam_sharh_01_665": {
+   "araeng": 7.86,
+   "ara": 0.0
+  },
+  "nahj_abduh_01_1062": {
+   "araeng": 3.76,
+   "ara": 0.0
+  },
+  "nahj_abduh_02_1063": {
+   "araeng": 4.02,
+   "ara": 0.0
+  },
+  "nahj_abduh_03_1064": {
+   "araeng": 4.01,
+   "ara": 0.0
+  },
+  "nahj_radi_01_1015": {
+   "araeng": 17.05,
+   "ara": 0.0
+  },
+  "rawaei_01_613": {
+   "araeng": 3.33,
+   "ara": 0.0
+  },
+  "tuhfat_alalim_01_1407": {
+   "araeng": 3.15,
+   "ara": 0.0
+  },
+  "tuhfat_alalim_02_1408": {
+   "araeng": 2.67,
+   "ara": 0.0
+  }
+ },
+ "w2_latin_share_araeng": 17.05,
+ "other_latin_min": 2.67,
+ "other_latin_max": 7.86,
+ "w2_latin_share_ara": 0.0
+}

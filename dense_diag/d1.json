@@ -1,0 +1,50 @@
+{
+ "both": {
+  "P0": {
+   "whole": 73,
+   "cut": 2,
+   "absent": 31
+  },
+  "P1": {
+   "whole": 82,
+   "cut": 1,
+   "absent": 23
+  }
+ },
+ "P0only": {
+  "P0": {
+   "whole": 9,
+   "cut": 7,
+   "absent": 6
+  },
+  "P1": {
+   "whole": 13,
+   "cut": 6,
+   "absent": 3
+  }
+ },
+ "P1only": {
+  "P0": {
+   "whole": 4,
+   "cut": 0,
+   "absent": 2
+  },
+  "P1": {
+   "whole": 5,
+   "cut": 0,
+   "absent": 1
+  }
+ },
+ "neither": {
+  "P0": {
+   "whole": 47,
+   "cut": 3,
+   "absent": 13
+  },
+  "P1": {
+   "whole": 50,
+   "cut": 4,
+   "absent": 9
+  }
+ }
+}

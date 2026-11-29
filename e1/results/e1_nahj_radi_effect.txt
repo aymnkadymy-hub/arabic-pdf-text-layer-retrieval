@@ -1,0 +1,8 @@
+P3_harfix_A      all               n 737 lost 24 gained 126 P0 0.817 policy 0.955
+P3_harfix_A      without nahj_radi n 698 lost 13 gained 126 P0 0.808 policy 0.970
+P7_always_ocr    all               n 737 lost 23 gained 128 P0 0.817 policy 0.959
+P7_always_ocr    without nahj_radi n 698 lost 12 gained 128 P0 0.808 policy 0.974
+P6_deployed_arbiter all               n 737 lost 8 gained 117 P0 0.817 policy 0.965
+P6_deployed_arbiter without nahj_radi n 698 lost 8 gained 117 P0 0.808 policy 0.964
+P1_qalam         all               n 737 lost 0 gained 124 P0 0.817 policy 0.985
+P1_qalam         without nahj_radi n 698 lost 0 gained 123 P0 0.808 policy 0.984

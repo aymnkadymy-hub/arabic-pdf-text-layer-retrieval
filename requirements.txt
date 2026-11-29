@@ -1,0 +1,10 @@
+pymupdf==2.0
+qalam==0.1.3
+harfix==0.7.0
+pdfminer.six==20260107
+numpy
+matplotlib
+pillow
+sentence-transformers
+transformers
+torch

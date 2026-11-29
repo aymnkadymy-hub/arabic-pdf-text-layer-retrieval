@@ -1,0 +1,143 @@
+{
+ "n_index_pages": 1416,
+ "n_neighbours": 904,
+ "QC": {
+  "P0_trust": {
+   "hit10": 0.7613,
+   "per_work": {
+    "abduh": 1.0,
+    "hikam-sharh": 0.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 0.0278,
+    "tuhfat-alalim": 0.525,
+    "tustari-bahj": 0.9543
+   }
+  },
+  "P1_qalam": {
+   "hit10": 0.9883,
+   "per_work": {
+    "abduh": 1.0,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 1.0,
+    "tuhfat-alalim": 1.0,
+    "tustari-bahj": 0.9695
+   }
+  },
+  "P7a_ocr_ara": {
+   "hit10": 0.9589,
+   "per_work": {
+    "abduh": 0.9832,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 0.7692,
+    "rawaei": 1.0,
+    "tuhfat-alalim": 0.95,
+    "tustari-bahj": 0.9695
+   }
+  },
+  "T_twin": {
+   "hit10": 1.0,
+   "per_work": {
+    "abduh": 1.0,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 1.0,
+    "tuhfat-alalim": 1.0,
+    "tustari-bahj": 1.0
+   }
+  }
+ },
+ "Q8": {
+  "P0_trust": {
+   "hit10": 0.7633,
+   "per_work": {
+    "abduh": 1.0,
+    "hikam-sharh": 0.05,
+    "nahj-subhi": 1.0,
+    "rawaei": 0.0,
+    "tuhfat-alalim": 0.4342,
+    "tustari-bahj": 1.0
+   }
+  },
+  "P1_qalam": {
+   "hit10": 1.0,
+   "per_work": {
+    "abduh": 1.0,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 1.0,
+    "tuhfat-alalim": 1.0,
+    "tustari-bahj": 1.0
+   }
+  },
+  "P7a_ocr_ara": {
+   "hit10": 0.9245,
+   "per_work": {
+    "abduh": 0.8889,
+    "hikam-sharh": 0.975,
+    "nahj-subhi": 0.7419,
+    "rawaei": 0.9714,
+    "tuhfat-alalim": 0.9474,
+    "tustari-bahj": 0.9476
+   }
+  },
+  "T_twin": {
+   "hit10": 1.0,
+   "per_work": {
+    "abduh": 1.0,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 1.0,
+    "tuhfat-alalim": 1.0,
+    "tustari-bahj": 1.0
+   }
+  }
+ },
+ "QC3": {
+  "P0_trust": {
+   "hit10": 0.6869,
+   "per_work": {
+    "abduh": 0.9832,
+    "hikam-sharh": 0.0,
+    "nahj-subhi": 0.9744,
+    "rawaei": 0.0278,
+    "tuhfat-alalim": 0.375,
+    "tustari-bahj": 0.8376
+   }
+  },
+  "P1_qalam": {
+   "hit10": 0.9569,
+   "per_work": {
+    "abduh": 0.9916,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 0.9722,
+    "tuhfat-alalim": 1.0,
+    "tustari-bahj": 0.8985
+   }
+  },
+  "P7a_ocr_ara": {
+   "hit10": 0.8239,
+   "per_work": {
+    "abduh": 0.8487,
+    "hikam-sharh": 0.8,
+    "nahj-subhi": 0.5385,
+    "rawaei": 0.8333,
+    "tuhfat-alalim": 0.925,
+    "tustari-bahj": 0.8274
+   }
+  },
+  "T_twin": {
+   "hit10": 0.9863,
+   "per_work": {
+    "abduh": 0.9916,
+    "hikam-sharh": 1.0,
+    "nahj-subhi": 1.0,
+    "rawaei": 1.0,
+    "tuhfat-alalim": 1.0,
+    "tustari-bahj": 0.9695
+   }
+  }
+ },
+ "hypothesis_H": true
+}

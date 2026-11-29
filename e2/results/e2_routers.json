@@ -1,0 +1,38 @@
+{
+ "harfix": {
+  "act_on_usable": 300,
+  "act_on_broken": 179,
+  "keep_on_broken": 30,
+  "precision": 0.3737,
+  "recall": 0.8565
+ },
+ "qalam": {
+  "act_on_usable": 117,
+  "act_on_broken": 46,
+  "keep_on_broken": 163,
+  "precision": 0.2822,
+  "recall": 0.2201
+ },
+ "deployed_gate": {
+  "act_on_usable": 0,
+  "act_on_broken": 33,
+  "keep_on_broken": 176,
+  "precision": 1.0,
+  "recall": 0.1579
+ },
+ "deployed_arbiter": {
+  "act_on_usable": 156,
+  "act_on_broken": 198,
+  "keep_on_broken": 11,
+  "precision": 0.5593,
+  "recall": 0.9474
+ },
+ "harfix_text_exploratory": {
+  "act_on_usable": 31,
+  "act_on_broken": 156,
+  "keep_on_broken": 53,
+  "precision": 0.8342,
+  "recall": 0.7464
+ },
+ "harfix_ocr_share": 0.9374
+}

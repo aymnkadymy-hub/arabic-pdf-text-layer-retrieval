@@ -1,0 +1,243 @@
+{
+ "n_q8": 716,
+ "n_passages": 41580,
+ "control": {
+  "n": 50,
+  "rank1": 50,
+  "top10": 50,
+  "pass": true
+ },
+ "retrieval": {
+  "Q8": {
+   "P0_trust": {
+    "hit10": 0.5098,
+    "hit10_ci_pdf": [
+     0.3986,
+     0.6048
+    ],
+    "vs_P0": {
+     "only_P0": 0,
+     "only_policy": 0,
+     "p_exact_mcnemar": 1.0,
+     "diff": 0.0,
+     "diff_ci_pdf": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "P1_qalam": {
+    "hit10": 0.5978,
+    "hit10_ci_pdf": [
+     0.5628,
+     0.6327
+    ],
+    "vs_P0": {
+     "only_P0": 54,
+     "only_policy": 117,
+     "p_exact_mcnemar": 1.6396436768554975e-06,
+     "diff": 0.088,
+     "diff_ci_pdf": [
+      -0.0137,
+      0.2169
+     ],
+     "p_holm": 1.1477505737988482e-05
+    }
+   },
+   "P2_qalam_routed": {
+    "hit10": 0.5978,
+    "hit10_ci_pdf": [
+     0.5628,
+     0.6309
+    ],
+    "vs_P0": {
+     "only_P0": 54,
+     "only_policy": 117,
+     "p_exact_mcnemar": 1.6396436768554975e-06,
+     "diff": 0.088,
+     "diff_ci_pdf": [
+      -0.0145,
+      0.2156
+     ],
+     "p_holm": 1.1477505737988482e-05
+    }
+   },
+   "P3_harfix_A": {
+    "hit10": 0.4665,
+    "hit10_ci_pdf": [
+     0.4128,
+     0.5161
+    ],
+    "vs_P0": {
+     "only_P0": 139,
+     "only_policy": 108,
+     "p_exact_mcnemar": 0.05606071440410275,
+     "diff": -0.0433,
+     "diff_ci_pdf": [
+      -0.1423,
+      0.0769
+     ],
+     "p_holm": 0.224242857616411
+    }
+   },
+   "P4_harfix_B": {
+    "hit10": 0.4665,
+    "hit10_ci_pdf": [
+     0.415,
+     0.5202
+    ],
+    "vs_P0": {
+     "only_P0": 139,
+     "only_policy": 108,
+     "p_exact_mcnemar": 0.05606071440410275,
+     "diff": -0.0433,
+     "diff_ci_pdf": [
+      -0.146,
+      0.0738
+     ],
+     "p_holm": 0.224242857616411
+    }
+   },
+   "P5_deployed_gate": {
+    "hit10": 0.5098,
+    "hit10_ci_pdf": [
+     0.3994,
+     0.6044
+    ],
+    "vs_P0": {
+     "only_P0": 0,
+     "only_policy": 0,
+     "p_exact_mcnemar": 1.0,
+     "diff": 0.0,
+     "diff_ci_pdf": [
+      0.0,
+      0.0
+     ],
+     "p_holm": 1.0
+    }
+   },
+   "P6_deployed_arbiter": {
+    "hit10": 0.567,
+    "hit10_ci_pdf": [
+     0.5253,
+     0.6076
+    ],
+    "vs_P0": {
+     "only_P0": 48,
+     "only_policy": 89,
+     "p_exact_mcnemar": 0.0005809879886357793,
+     "diff": 0.0573,
+     "diff_ci_pdf": [
+      -0.038,
+      0.1597
+     ],
+     "p_holm": 0.0029049399431788966
+    }
+   },
+   "P7_always_ocr": {
+    "hit10": 0.4763,
+    "hit10_ci_pdf": [
+     0.4312,
+     0.5214
+    ],
+    "vs_P0": {
+     "only_P0": 146,
+     "only_policy": 122,
+     "p_exact_mcnemar": 0.15991031549434506,
+     "diff": -0.0335,
+     "diff_ci_pdf": [
+      -0.1488,
+      0.0943
+     ],
+     "p_holm": 0.3198206309886901
+    }
+   },
+   "P8_oracle": {
+    "hit10": 0.602,
+    "hit10_ci_pdf": [
+     0.5664,
+     0.637
+    ],
+    "vs_P0": {
+     "only_P0": 53,
+     "only_policy": 119,
+     "p_exact_mcnemar": 5.277501979327359e-07,
+     "diff": 0.0922,
+     "diff_ci_pdf": [
+      -0.0085,
+      0.2179
+     ],
+     "p_holm": 4.222001583461887e-06
+    }
+   },
+   "X1_harfix_text": {
+    "hit10": 0.5503,
+    "hit10_ci_pdf": [
+     0.4917,
+     0.6008
+    ],
+    "vs_P0": {
+     "only_P0": 39,
+     "only_policy": 68,
+     "p_exact_mcnemar": 0.006517764631278962,
+     "diff": 0.0405,
+     "diff_ci_pdf": [
+      -0.0418,
+      0.147
+     ]
+    }
+   }
+  }
+ },
+ "h_e": {
+  "n": 205,
+  "P0": 0.6098,
+  "qalam": 0.5805,
+  "only_P0": 23,
+  "only_qalam": 17,
+  "p_exact_mcnemar": 0.42959050784338615,
+  "supported": false
+ },
+ "bands": {
+  "0.0-0.1": {
+   "n": 109,
+   "P0": 0.0275,
+   "qalam": 0.6972,
+   "only_P0": 0,
+   "only_qalam": 73,
+   "p_exact_mcnemar": 2.117582368135751e-22
+  },
+  "0.1-0.3": {
+   "n": 64,
+   "P0": 0.4531,
+   "qalam": 0.5938,
+   "only_P0": 4,
+   "only_qalam": 13,
+   "p_exact_mcnemar": 0.049041748046875
+  },
+  "0.3-0.5": {
+   "n": 205,
+   "P0": 0.6098,
+   "qalam": 0.5805,
+   "only_P0": 23,
+   "only_qalam": 17,
+   "p_exact_mcnemar": 0.42959050784338615
+  },
+  "0.5-0.7": {
+   "n": 141,
+   "P0": 0.5674,
+   "qalam": 0.5887,
+   "only_P0": 5,
+   "only_qalam": 8,
+   "p_exact_mcnemar": 0.5810546875
+  },
+  "0.7-1.0": {
+   "n": 197,
+   "P0": 0.6497,
+   "qalam": 0.5685,
+   "only_P0": 22,
+   "only_qalam": 6,
+   "p_exact_mcnemar": 0.0037191659212112427
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "pages_per_pdf": 2,
+ "seed": "20261028:bench:<pdf>",
+ "per_pdf_mean_secs": {
+  "bahj_01_627.pdf.pdf": {
+   "default": 0.0054,
+   "sorted_reversed": 0.012,
+   "qalam": 0.0035,
+   "harfix_scan": 0.3833,
+   "harfix_repair": 0.009,
+   "harfix_text": 0.0066,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0005,
+   "ocr": 2.1963
+  },
+  "bahj_02_636.pdf.pdf": {
+   "default": 0.0017,
+   "sorted_reversed": 0.0096,
+   "qalam": 0.0034,
+   "harfix_scan": 0.3088,
+   "harfix_repair": 0.0068,
+   "harfix_text": 0.0052,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.655
+  },
+  "bahj_03_639.pdf.pdf": {
+   "default": 0.0017,
+   "sorted_reversed": 0.009,
+   "qalam": 0.0035,
+   "harfix_scan": 0.2546,
+   "harfix_repair": 0.0067,
+   "harfix_text": 0.005,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.6761
+  },
+  "bahj_04_645.pdf.pdf": {
+   "default": 0.002,
+   "sorted_reversed": 0.0126,
+   "qalam": 0.0034,
+   "harfix_scan": 0.3676,
+   "harfix_repair": 0.0097,
+   "harfix_text": 0.0072,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0006,
+   "ocr": 2.3242
+  },
+  "bahj_05_648.pdf.pdf": {
+   "default": 0.002,
+   "sorted_reversed": 0.0105,
+   "qalam": 0.0037,
+   "harfix_scan": 0.3222,
+   "harfix_repair": 0.0078,
+   "harfix_text": 0.0059,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0005,
+   "ocr": 1.8982
+  },
+  "bahj_07_773.pdf.pdf": {
+   "default": 0.0049,
+   "sorted_reversed": 0.0087,
+   "qalam": 0.0027,
+   "harfix_scan": 0.1268,
+   "harfix_repair": 0.0065,
+   "harfix_text": 0.0049,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.6055
+  },
+  "bahj_09_784.pdf.pdf": {
+   "default": 0.0016,
+   "sorted_reversed": 0.0095,
+   "qalam": 0.0028,
+   "harfix_scan": 0.1628,
+   "harfix_repair": 0.0059,
+   "harfix_text": 0.0042,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.6472
+  },
+  "bahj_10_736.pdf.pdf": {
+   "default": 0.0016,
+   "sorted_reversed": 0.0102,
+   "qalam": 0.003,
+   "harfix_scan": 0.1459,
+   "harfix_repair": 0.0058,
+   "harfix_text": 0.0043,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.7031
+  },
+  "bahj_11_761.pdf.pdf": {
+   "default": 0.0015,
+   "sorted_reversed": 0.0087,
+   "qalam": 0.0029,
+   "harfix_scan": 0.1251,
+   "harfix_repair": 0.0062,
+   "harfix_text": 0.0047,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.5889
+  },
+  "bahj_13_771.pdf.pdf": {
+   "default": 0.0017,
+   "sorted_reversed": 0.0092,
+   "qalam": 0.0028,
+   "harfix_scan": 0.1575,
+   "harfix_repair": 0.0062,
+   "harfix_text": 0.0044,
+   "deployed_gate": 0.0,
+   "bigram_score": 0.0004,
+   "ocr": 1.6057
+  },
+  "bahj_14_785.pdf.pdf": {
+   "default": 0.0035,
+   "sorted_reversed": 0.0093,
+   "qalam": 0.003,
+   "harfix_scan": 0.1388,
+   "harfix_repair": 0.0055,
+   "harfix_text": 0.004,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0004,
+   "ocr": 1.5444
+  },
+  "hikam_sharh_01_665.pdf.pdf": {
+   "default": 0.0035,
+   "sorted_reversed": 0.0071,
+   "qalam": 0.0031,
+   "harfix_scan": 0.1111,
+   "harfix_repair": 0.0039,
+   "harfix_text": 0.0031,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0003,
+   "ocr": 1.2342
+  },
+  "nahj_abduh_01_1062.pdf.pdf": {
+   "default": 0.0023,
+   "sorted_reversed": 0.0152,
+   "qalam": 0.0033,
+   "harfix_scan": 0.1456,
+   "harfix_repair": 0.0054,
+   "harfix_text": 0.0038,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0004,
+   "ocr": 1.485
+  },
+  "nahj_abduh_02_1063.pdf.pdf": {
+   "default": 0.002,
+   "sorted_reversed": 0.0176,
+   "qalam": 0.0029,
+   "harfix_scan": 0.1031,
+   "harfix_repair": 0.0069,
+   "harfix_text": 0.005,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0005,
+   "ocr": 1.544
+  },
+  "nahj_abduh_03_1064.pdf.pdf": {
+   "default": 0.0019,
+   "sorted_reversed": 0.0135,
+   "qalam": 0.0027,
+   "harfix_scan": 0.0858,
+   "harfix_repair": 0.0055,
+   "harfix_text": 0.004,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0004,
+   "ocr": 1.2668
+  },
+  "nahj_radi_01_1015.pdf.pdf": {
+   "default": 0.002,
+   "sorted_reversed": 0.0163,
+   "qalam": 0.0038,
+   "harfix_scan": 0.2275,
+   "harfix_repair": 0.0043,
+   "harfix_text": 0.0031,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0004,
+   "ocr": 1.1055
+  },
+  "rawaei_01_613.pdf.pdf": {
+   "default": 0.0041,
+   "sorted_reversed": 0.0061,
+   "qalam": 0.0037,
+   "harfix_scan": 0.0944,
+   "harfix_repair": 0.0034,
+   "harfix_text": 0.0028,
+   "deployed_gate": 0.0001,
+   "bigram_score": 0.0003,
+   "ocr": 1.1893
+  },
+  "tuhfat_alalim_01_1407.pdf.pdf": {
+   "default": 0.0066,
+   "sorted_reversed": 0.0091,
+   "qalam": 0.0063,
+   "harfix_scan": 0.2634,
+   "harfix_repair": 0.0049,
+   "harfix_text": 0.0042,
+   "deployed_gate": 0.0002,
+   "bigram_score": 0.0004,
+   "ocr": 1.537
+  },
+  "tuhfat_alalim_02_1408.pdf.pdf": {
+   "default": 0.0075,
+   "sorted_reversed": 0.0111,
+   "qalam": 0.006,
+   "harfix_scan": 0.2586,
+   "harfix_repair": 0.0063,
+   "harfix_text": 0.0053,
+   "deployed_gate": 0.0002,
+   "bigram_score": 0.0004,
+   "ocr": 1.8197
+  }
+ }
+}

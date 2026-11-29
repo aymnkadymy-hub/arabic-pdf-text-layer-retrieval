@@ -1,0 +1,205 @@
+{
+ "n_pages": 511,
+ "note": "exploratory, after the pre-registered analysis; the paper's labels are unchanged",
+ "paper_label_reproduced": 511,
+ "usable_by_precision_but_recall_below_0.5": 0,
+ "usable_by_precision_but_len_ratio_below_0.5": 0,
+ "usable_by_precision_but_len_ratio_above_1.5": 0,
+ "sweep": {
+  "prec@0.3": {
+   "usable": 348,
+   "broken": 163,
+   "agree_with_paper": 465,
+   "P0_hit10_usable": 0.9971,
+   "P0_hit10_broken": 0.2638
+  },
+  "prec@0.4": {
+   "usable": 333,
+   "broken": 178,
+   "agree_with_paper": 480,
+   "P0_hit10_usable": 0.997,
+   "P0_hit10_broken": 0.3258
+  },
+  "prec@0.5": {
+   "usable": 302,
+   "broken": 209,
+   "agree_with_paper": 511,
+   "P0_hit10_usable": 0.9967,
+   "P0_hit10_broken": 0.4258
+  },
+  "prec@0.6": {
+   "usable": 256,
+   "broken": 255,
+   "agree_with_paper": 465,
+   "P0_hit10_usable": 1.0,
+   "P0_hit10_broken": 0.5255
+  },
+  "prec@0.7": {
+   "usable": 200,
+   "broken": 311,
+   "agree_with_paper": 409,
+   "P0_hit10_usable": 1.0,
+   "P0_hit10_broken": 0.6109
+  },
+  "rec@0.3": {
+   "usable": 359,
+   "broken": 152,
+   "agree_with_paper": 454,
+   "P0_hit10_usable": 0.9889,
+   "P0_hit10_broken": 0.2303
+  },
+  "rec@0.4": {
+   "usable": 350,
+   "broken": 161,
+   "agree_with_paper": 463,
+   "P0_hit10_usable": 0.9914,
+   "P0_hit10_broken": 0.2671
+  },
+  "rec@0.5": {
+   "usable": 325,
+   "broken": 186,
+   "agree_with_paper": 488,
+   "P0_hit10_usable": 0.9938,
+   "P0_hit10_broken": 0.3602
+  },
+  "rec@0.6": {
+   "usable": 279,
+   "broken": 232,
+   "agree_with_paper": 484,
+   "P0_hit10_usable": 1.0,
+   "P0_hit10_broken": 0.4784
+  },
+  "rec@0.7": {
+   "usable": 218,
+   "broken": 293,
+   "agree_with_paper": 427,
+   "P0_hit10_usable": 1.0,
+   "P0_hit10_broken": 0.587
+  },
+  "f1@0.3": {
+   "usable": 354,
+   "broken": 157,
+   "agree_with_paper": 459,
+   "P0_hit10_usable": 0.9915,
+   "P0_hit10_broken": 0.2484
+  },
+  "f1@0.4": {
+   "usable": 338,
+   "broken": 173,
+   "agree_with_paper": 475,
+   "P0_hit10_usable": 0.997,
+   "P0_hit10_broken": 0.3064
+  },
+  "f1@0.5": {
+   "usable": 312,
+   "broken": 199,
+   "agree_with_paper": 501,
+   "P0_hit10_usable": 0.9968,
+   "P0_hit10_broken": 0.397
+  },
+  "f1@0.6": {
+   "usable": 264,
+   "broken": 247,
+   "agree_with_paper": 473,
+   "P0_hit10_usable": 1.0,
+   "P0_hit10_broken": 0.5101
+  },
+  "f1@0.7": {
+   "usable": 208,
+   "broken": 303,
+   "agree_with_paper": 417,
+   "P0_hit10_usable": 1.0,
+   "P0_hit10_broken": 0.6007
+  }
+ },
+ "routers": {
+  "paper(prec@0.5)": {
+   "harfix": {
+    "precision": 0.3737,
+    "recall": 0.8565
+   },
+   "qalam": {
+    "precision": 0.2822,
+    "recall": 0.2201
+   },
+   "deployed_gate": {
+    "precision": 1.0,
+    "recall": 0.1579
+   },
+   "deployed_arbiter": {
+    "precision": 0.5593,
+    "recall": 0.9474
+   },
+   "harfix_text": {
+    "precision": 0.8342,
+    "recall": 0.7464
+   }
+  },
+  "recall@0.5": {
+   "harfix": {
+    "precision": 0.3257,
+    "recall": 0.8387
+   },
+   "qalam": {
+    "precision": 0.1963,
+    "recall": 0.172
+   },
+   "deployed_gate": {
+    "precision": 1.0,
+    "recall": 0.1774
+   },
+   "deployed_arbiter": {
+    "precision": 0.5028,
+    "recall": 0.957
+   },
+   "harfix_text": {
+    "precision": 0.738,
+    "recall": 0.7419
+   }
+  },
+  "f1@0.5": {
+   "harfix": {
+    "precision": 0.3528,
+    "recall": 0.8492
+   },
+   "qalam": {
+    "precision": 0.2331,
+    "recall": 0.191
+   },
+   "deployed_gate": {
+    "precision": 1.0,
+    "recall": 0.1658
+   },
+   "deployed_arbiter": {
+    "precision": 0.5339,
+    "recall": 0.9497
+   },
+   "harfix_text": {
+    "precision": 0.7914,
+    "recall": 0.7437
+   }
+  },
+  "prec@0.7": {
+   "harfix": {
+    "precision": 0.5825,
+    "recall": 0.8971
+   },
+   "qalam": {
+    "precision": 0.6748,
+    "recall": 0.3537
+   },
+   "deployed_gate": {
+    "precision": 1.0,
+    "recall": 0.1061
+   },
+   "deployed_arbiter": {
+    "precision": 0.8136,
+    "recall": 0.926
+   },
+   "harfix_text": {
+    "precision": 1.0,
+    "recall": 0.6013
+   }
+  }
+ }
+}

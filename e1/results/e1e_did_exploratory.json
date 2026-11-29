@@ -1,0 +1,9 @@
+{
+ "did_qalam_minus_P0_wordorder_band_minus_clean_band": 0.0519,
+ "ci95_pdf_cluster": [
+  -0.015,
+  0.1282
+ ],
+ "n_boot_valid": 2000,
+ "note": "exploratory, not in addendum 6"
+}

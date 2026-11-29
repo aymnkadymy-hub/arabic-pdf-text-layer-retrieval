@@ -1,0 +1,268 @@
+{
+ "n_q8": 490,
+ "light_mismatch": 0,
+ "checkA": {
+  "n": 100,
+  "median": 1.0,
+  "min": 0.99996
+ },
+ "control": {
+  "n": 50,
+  "rank1": 50,
+  "pass": true
+ },
+ "retrieval": {
+  "P0_trust": {
+   "hit10": 0.4796,
+   "per_work": {
+    "abduh": 0.6239,
+    "hikam-sharh": 0.0,
+    "nahj-subhi": 0.5806,
+    "rawaei": 0.0,
+    "tuhfat-alalim": 0.2237,
+    "tustari-bahj": 0.6649
+   },
+   "vs_P1_qalam": {
+    "wins": 28,
+    "losses": 88,
+    "p": 2.0883550312393545e-08,
+    "diff": -0.1224,
+    "works_better_tied_worse": [
+     2,
+     1,
+     3
+    ]
+   }
+  },
+  "P1_qalam": {
+   "hit10": 0.602,
+   "per_work": {
+    "abduh": 0.6239,
+    "hikam-sharh": 0.7,
+    "nahj-subhi": 0.5484,
+    "rawaei": 0.6,
+    "tuhfat-alalim": 0.5395,
+    "tustari-bahj": 0.6021
+   },
+   "vs_P0_trust": {
+    "wins": 88,
+    "losses": 28,
+    "p": 2.0883550312393545e-08,
+    "diff": 0.1224,
+    "works_better_tied_worse": [
+     3,
+     1,
+     2
+    ]
+   }
+  },
+  "P3_harfix_A": {
+   "hit10": 0.4755,
+   "per_work": {
+    "abduh": 0.5043,
+    "hikam-sharh": 0.725,
+    "nahj-subhi": 0.2258,
+    "rawaei": 0.5429,
+    "tuhfat-alalim": 0.3816,
+    "tustari-bahj": 0.4712
+   },
+   "vs_P0_trust": {
+    "wins": 90,
+    "losses": 92,
+    "p": 0.9409380458482176,
+    "diff": -0.0041,
+    "works_better_tied_worse": [
+     3,
+     0,
+     3
+    ]
+   },
+   "vs_P1_qalam": {
+    "wins": 46,
+    "losses": 108,
+    "p": 6.327895315902105e-07,
+    "diff": -0.1265,
+    "works_better_tied_worse": [
+     1,
+     0,
+     5
+    ]
+   }
+  },
+  "P6_deployed_arbiter": {
+   "hit10": 0.5347,
+   "per_work": {
+    "abduh": 0.6325,
+    "hikam-sharh": 0.725,
+    "nahj-subhi": 0.5806,
+    "rawaei": 0.5429,
+    "tuhfat-alalim": 0.3947,
+    "tustari-bahj": 0.4817
+   },
+   "vs_P0_trust": {
+    "wins": 77,
+    "losses": 50,
+    "p": 0.020680784018917542,
+    "diff": 0.0551,
+    "works_better_tied_worse": [
+     4,
+     1,
+     1
+    ]
+   },
+   "vs_P1_qalam": {
+    "wins": 32,
+    "losses": 65,
+    "p": 0.0010496073324912283,
+    "diff": -0.0673,
+    "works_better_tied_worse": [
+     3,
+     0,
+     3
+    ]
+   }
+  },
+  "P7_always_ocr": {
+   "hit10": 0.4776,
+   "per_work": {
+    "abduh": 0.5043,
+    "hikam-sharh": 0.725,
+    "nahj-subhi": 0.2258,
+    "rawaei": 0.5429,
+    "tuhfat-alalim": 0.3947,
+    "tustari-bahj": 0.4712
+   },
+   "vs_P0_trust": {
+    "wins": 95,
+    "losses": 96,
+    "p": 1.0,
+    "diff": -0.002,
+    "works_better_tied_worse": [
+     3,
+     0,
+     3
+    ]
+   },
+   "vs_P1_qalam": {
+    "wins": 45,
+    "losses": 106,
+    "p": 7.494000144757461e-07,
+    "diff": -0.1245,
+    "works_better_tied_worse": [
+     1,
+     0,
+     5
+    ],
+    "p_holm2": 1.4988000289514923e-06
+   }
+  },
+  "P7a_ocr_ara": {
+   "hit10": 0.4959,
+   "per_work": {
+    "abduh": 0.4786,
+    "hikam-sharh": 0.7,
+    "nahj-subhi": 0.4516,
+    "rawaei": 0.5429,
+    "tuhfat-alalim": 0.4474,
+    "tustari-bahj": 0.4817
+   },
+   "vs_P0_trust": {
+    "wins": 97,
+    "losses": 89,
+    "p": 0.6078857641460883,
+    "diff": 0.0163,
+    "works_better_tied_worse": [
+     3,
+     0,
+     3
+    ]
+   },
+   "vs_P1_qalam": {
+    "wins": 39,
+    "losses": 91,
+    "p": 5.876389856455342e-06,
+    "diff": -0.1061,
+    "works_better_tied_worse": [
+     0,
+     1,
+     5
+    ],
+    "p_holm2": 5.876389856455342e-06
+   }
+  },
+  "P8_oracle": {
+   "hit10": 0.5939,
+   "per_work": {
+    "abduh": 0.6239,
+    "hikam-sharh": 0.7,
+    "nahj-subhi": 0.5484,
+    "rawaei": 0.6,
+    "tuhfat-alalim": 0.5395,
+    "tustari-bahj": 0.5812
+   },
+   "vs_P0_trust": {
+    "wins": 87,
+    "losses": 31,
+    "p": 2.482077505301118e-07,
+    "diff": 0.1143,
+    "works_better_tied_worse": [
+     3,
+     1,
+     2
+    ]
+   },
+   "vs_P1_qalam": {
+    "wins": 2,
+    "losses": 6,
+    "p": 0.2890625,
+    "diff": -0.0082,
+    "works_better_tied_worse": [
+     0,
+     5,
+     1
+    ]
+   }
+  },
+  "T_twin": {
+   "hit10": 0.6367,
+   "per_work": {
+    "abduh": 0.6838,
+    "hikam-sharh": 0.725,
+    "nahj-subhi": 0.5484,
+    "rawaei": 0.6286,
+    "tuhfat-alalim": 0.6053,
+    "tustari-bahj": 0.6178
+   },
+   "vs_P0_trust": {
+    "wins": 109,
+    "losses": 32,
+    "p": 5.02296156526002e-11,
+    "diff": 0.1571,
+    "works_better_tied_worse": [
+     4,
+     0,
+     2
+    ]
+   },
+   "vs_P1_qalam": {
+    "wins": 36,
+    "losses": 19,
+    "p": 0.030028945411892494,
+    "diff": 0.0347,
+    "works_better_tied_worse": [
+     5,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ "clean_exploratory": {
+  "n": 194,
+  "P0": 0.6392,
+  "P1": 0.6082,
+  "only_P0": 13,
+  "only_P1": 7,
+  "p": 0.26317596435546875
+ }
+}

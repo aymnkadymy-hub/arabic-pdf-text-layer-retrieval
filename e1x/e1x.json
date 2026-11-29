@@ -1,0 +1,382 @@
+{
+ "QC": {
+  "n": 737,
+  "per_work_n": {
+   "abduh": 119,
+   "hikam-sharh": 40,
+   "nahj-subhi": 39,
+   "rawaei": 36,
+   "tuhfat-alalim": 80,
+   "tustari-bahj": 423
+  },
+  "per_work": {
+   "P0_trust": {
+    "abduh": 100.0,
+    "hikam-sharh": 0.0,
+    "nahj-subhi": 97.4,
+    "rawaei": 0.0,
+    "tuhfat-alalim": 48.8,
+    "tustari-bahj": 96.0
+   },
+   "P1_qalam": {
+    "abduh": 100.0,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 100.0,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 100.0,
+    "tustari-bahj": 97.4
+   },
+   "P3_harfix_A": {
+    "abduh": 98.3,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 69.2,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 93.8,
+    "tustari-bahj": 96.7
+   },
+   "P6_deployed_arbiter": {
+    "abduh": 100.0,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 97.4,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 98.8,
+    "tustari-bahj": 94.3
+   },
+   "P7_always_ocr": {
+    "abduh": 98.3,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 69.2,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 98.8,
+    "tustari-bahj": 96.5
+   },
+   "P8_oracle": {
+    "abduh": 100.0,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 100.0,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 100.0,
+    "tustari-bahj": 97.6
+   },
+   "X1_harfix_text": {
+    "abduh": 100.0,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 97.4,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 91.2,
+    "tustari-bahj": 97.2
+   }
+  },
+  "work_mean": {
+   "P0_trust": 57.0,
+   "P1_qalam": 99.6,
+   "P3_harfix_A": 93.0,
+   "P6_deployed_arbiter": 98.4,
+   "P7_always_ocr": 93.8,
+   "P8_oracle": 99.6,
+   "X1_harfix_text": 97.6
+  },
+  "by_label": {
+   "P0_trust": {
+    "usable": 99.1,
+    "broken": 66.2
+   },
+   "P1_qalam": {
+    "usable": 99.1,
+    "broken": 98.0
+   },
+   "P3_harfix_A": {
+    "usable": 95.4,
+    "broken": 95.7
+   },
+   "P6_deployed_arbiter": {
+    "usable": 97.4,
+    "broken": 95.7
+   },
+   "P7_always_ocr": {
+    "usable": 95.4,
+    "broken": 96.4
+   },
+   "P8_oracle": {
+    "usable": 99.1,
+    "broken": 98.2
+   },
+   "X1_harfix_text": {
+    "usable": 99.4,
+    "broken": 95.4
+   }
+  },
+  "by_label_n": {
+   "usable": 346,
+   "broken": 391
+  },
+  "vs_P1": {
+   "P3_harfix_A": {
+    "P1_only": 28,
+    "policy_only": 6,
+    "p": 0.00019512558355927467,
+    "works_P1_better_tied_worse": [
+     4,
+     2,
+     0
+    ],
+    "p_holm3": 0.00039025116711854935
+   },
+   "P6_deployed_arbiter": {
+    "P1_only": 15,
+    "policy_only": 0,
+    "p": 6.103515625e-05,
+    "works_P1_better_tied_worse": [
+     3,
+     3,
+     0
+    ],
+    "p_holm3": 0.00018310546875
+   },
+   "P7_always_ocr": {
+    "P1_only": 24,
+    "policy_only": 5,
+    "p": 0.0005461126565933228,
+    "works_P1_better_tied_worse": [
+     4,
+     2,
+     0
+    ],
+    "p_holm3": 0.0005461126565933228
+   },
+   "X1_harfix_text": {
+    "P1_only": 13,
+    "policy_only": 4,
+    "p": 0.049041748046875,
+    "works_P1_better_tied_worse": [
+     3,
+     3,
+     0
+    ]
+   }
+  },
+  "ci_work_vs_P0": {
+   "P1_qalam": [
+    3.7,
+    67.5
+   ],
+   "P3_harfix_A": [
+    0.5,
+    62.5
+   ],
+   "P6_deployed_arbiter": [
+    1.2,
+    70.4
+   ],
+   "P7_always_ocr": [
+    0.7,
+    66.3
+   ],
+   "P8_oracle": [
+    4.0,
+    70.7
+   ],
+   "X1_harfix_text": [
+    3.4,
+    68.2
+   ]
+  }
+ },
+ "Q8": {
+  "n": 716,
+  "per_work_n": {
+   "abduh": 117,
+   "hikam-sharh": 39,
+   "nahj-subhi": 33,
+   "rawaei": 35,
+   "tuhfat-alalim": 76,
+   "tustari-bahj": 416
+  },
+  "per_work": {
+   "P0_trust": {
+    "abduh": 99.1,
+    "hikam-sharh": 2.6,
+    "nahj-subhi": 100.0,
+    "rawaei": 2.9,
+    "tuhfat-alalim": 40.8,
+    "tustari-bahj": 98.1
+   },
+   "P1_qalam": {
+    "abduh": 100.0,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 100.0,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 100.0,
+    "tustari-bahj": 98.1
+   },
+   "P3_harfix_A": {
+    "abduh": 93.2,
+    "hikam-sharh": 97.4,
+    "nahj-subhi": 69.7,
+    "rawaei": 97.1,
+    "tuhfat-alalim": 82.9,
+    "tustari-bahj": 93.3
+   },
+   "P6_deployed_arbiter": {
+    "abduh": 99.1,
+    "hikam-sharh": 97.4,
+    "nahj-subhi": 100.0,
+    "rawaei": 97.1,
+    "tuhfat-alalim": 98.7,
+    "tustari-bahj": 95.7
+   },
+   "P7_always_ocr": {
+    "abduh": 93.2,
+    "hikam-sharh": 97.4,
+    "nahj-subhi": 69.7,
+    "rawaei": 97.1,
+    "tuhfat-alalim": 97.4,
+    "tustari-bahj": 93.3
+   },
+   "P8_oracle": {
+    "abduh": 100.0,
+    "hikam-sharh": 100.0,
+    "nahj-subhi": 100.0,
+    "rawaei": 100.0,
+    "tuhfat-alalim": 100.0,
+    "tustari-bahj": 97.1
+   },
+   "X1_harfix_text": {
+    "abduh": 99.1,
+    "hikam-sharh": 97.4,
+    "nahj-subhi": 100.0,
+    "rawaei": 97.1,
+    "tuhfat-alalim": 81.6,
+    "tustari-bahj": 95.7
+   }
+  },
+  "work_mean": {
+   "P0_trust": 57.2,
+   "P1_qalam": 99.7,
+   "P3_harfix_A": 88.9,
+   "P6_deployed_arbiter": 98.0,
+   "P7_always_ocr": 91.4,
+   "P8_oracle": 99.5,
+   "X1_harfix_text": 95.1
+  },
+  "by_label": {
+   "P0_trust": {
+    "usable": 98.2,
+    "broken": 68.3
+   },
+   "P1_qalam": {
+    "usable": 98.5,
+    "broken": 99.2
+   },
+   "P3_harfix_A": {
+    "usable": 92.0,
+    "broken": 91.0
+   },
+   "P6_deployed_arbiter": {
+    "usable": 96.2,
+    "broken": 97.6
+   },
+   "P7_always_ocr": {
+    "usable": 91.7,
+    "broken": 94.2
+   },
+   "P8_oracle": {
+    "usable": 98.5,
+    "broken": 98.1
+   },
+   "X1_harfix_text": {
+    "usable": 97.0,
+    "broken": 93.4
+   }
+  },
+  "by_label_n": {
+   "usable": 338,
+   "broken": 378
+  },
+  "vs_P1": {
+   "P3_harfix_A": {
+    "P1_only": 53,
+    "policy_only": 0,
+    "p": 2.220446049250313e-16,
+    "works_P1_better_tied_worse": [
+     6,
+     0,
+     0
+    ],
+    "p_holm3": 6.661338147750939e-16
+   },
+   "P6_deployed_arbiter": {
+    "P1_only": 14,
+    "policy_only": 0,
+    "p": 0.0001220703125,
+    "works_P1_better_tied_worse": [
+     5,
+     1,
+     0
+    ],
+    "p_holm3": 0.0001220703125
+   },
+   "P7_always_ocr": {
+    "P1_only": 42,
+    "policy_only": 0,
+    "p": 4.547473508864641e-13,
+    "works_P1_better_tied_worse": [
+     6,
+     0,
+     0
+    ],
+    "p_holm3": 9.094947017729282e-13
+   },
+   "X1_harfix_text": {
+    "P1_only": 27,
+    "policy_only": 0,
+    "p": 1.4901161193847656e-08,
+    "works_P1_better_tied_worse": [
+     5,
+     1,
+     0
+    ]
+   }
+  },
+  "ci_work_vs_P0": {
+   "P1_qalam": [
+    2.4,
+    71.8
+   ],
+   "P3_harfix_A": [
+    -3.6,
+    59.1
+   ],
+   "P6_deployed_arbiter": [
+    0.5,
+    71.1
+   ],
+   "P7_always_ocr": [
+    -3.5,
+    66.8
+   ],
+   "P8_oracle": [
+    1.6,
+    72.7
+   ],
+   "X1_harfix_text": [
+    0.2,
+    66.0
+   ]
+  }
+ },
+ "qalam_coldstart_raw": {
+  "what": "qalam 0.1.3 opening cost for the hardest volume (rawaei_01_613, 237 pages) in a fresh process; page text is then instant (0.0000 CPU s per page)",
+  "runs_cpu_seconds_open": {
+   "fresh process": 8.493,
+   "fresh process, after pymupdf.open": 6.816,
+   "benchmark call sequence, fresh process": 6.102
+  },
+  "same_process_second_open_cpu_seconds": 1.088,
+  "amortised_cpu_seconds_per_page_cold": [
+   0.026,
+   0.036
+  ],
+  "note": "light runner (50% CPU quota): wall time about twice the CPU time. In the batch benchmark (e1_cost_bench.json) the volume came after 16 others in one process and opened in about 0.9 s: qalam evidently caches work across documents. Measured 2026-10-28 by the commands in commands.log."
+ }
+}

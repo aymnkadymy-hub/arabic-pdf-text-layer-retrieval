@@ -1,0 +1,20 @@
+{
+ "n": 8,
+ "hits": {
+  "E1s_sort": 2,
+  "E2p_pdftotext": 3,
+  "E3m_pdfminer": 0,
+  "P0_trust": 3,
+  "P1_qalam": 3,
+  "P2_qalam_routed": 3,
+  "P3_harfix_A": 5,
+  "P4_harfix_B": 5,
+  "P5_deployed_gate": 3,
+  "P6_deployed_arbiter": 5,
+  "P7_always_ocr": 5,
+  "P7a_ocr_ara": 6,
+  "P8_oracle": 5,
+  "T_twin": 8,
+  "X1_harfix_text": 5
+ }
+}
