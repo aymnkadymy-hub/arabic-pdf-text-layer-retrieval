@@ -2,7 +2,7 @@
 
 Code, pre-registration documents and stored results for the paper
 
-> Khudaier, A. H., & Yousef, A. K. *Logical-Order Extraction versus OCR Routing for Retrieval from Born-Digital Arabic PDF Books: A Page-Aligned Evaluation.* Manuscript in preparation for submission to the *Journal of Information Science Theory and Practice*; not yet peer reviewed.
+> Yousef, A. K., Hammood, D. H., & Khudaier, A. H. *Logical-Order Extraction versus OCR Routing for Retrieval from Born-Digital Arabic PDF Books: A Page-Aligned Evaluation.* Manuscript in preparation for submission to the *Journal of Information Science Theory and Practice*; not yet peer reviewed.
 
 The study asks whether page-level text-layer gating and OCR routing help a retriever more than three plain choices: trusting the text layer, changing the extractor, or sending every page to OCR. The reference text comes from the publisher's own Word editions, which for 13 PDFs break into exactly the same pages as the PDFs.
 
