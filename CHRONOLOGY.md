@@ -17,5 +17,6 @@ Every date below comes from a dated statement inside the document itself or from
 | 29 Nov | Audit analyses: rank metrics, work-level and leave-one-work-out results, alternative coverage definitions and thresholds (`audit/`) | exploratory, after all results were known | this repository |
 | 29 Nov | Human check E2.H: sample, instructions and analysis fixed before any label (`human_check/`, key hash in `key.sha256`) | pre-registered; not yet carried out | this repository |
 | 29 Nov | Modern-OCR test subset fixed before any run (`modern_ocr/`, hash in `ocr_subset.sha256`) | pre-registered; not yet carried out | this repository |
+| 2 Dec | Review round: count of pages the deployed gate flagged and replaced (`audit/a3_gate_replace.py`); like-for-like timing ratio computed from the stored cost benchmark; no new experiment run | exploratory, after all results were known | this repository |
 
 Analyses that were tried and not reported in the paper: none known. The preliminary E2 run is superseded by the full run of the same design, and its results are kept in the authors' records.

@@ -54,6 +54,13 @@ N = {
  'cold_pdftotext': f"{COLD['pdftotext']:.3f}", 'cold_pdfminer': f"{COLD['pdfminer']:.2f}", 'ocr_s': f'{OCR_S:.2f}',
  'ocr_over_qalam': f"{OCR_S / COLD['qalam']:.0f}",
 }
+# review round 3 (2 Dec 2026): like-for-like timing on the same 38 pages, and the deployed gate's flags vs replacements
+QW = sum(v['qalam'] for v in BENCH['per_pdf_mean_secs'].values()) / len(BENCH['per_pdf_mean_secs'])
+N['qalam_warm_s'] = f'{QW:.4f}'; N['ocr_over_qalam_warm'] = f'{round(OCR_S / QW, -1):.0f}'
+A3 = os.environ.get('A3_RESULTS', os.path.join(BASE, 'audit/results/a3_gate_replace.json'))
+if os.path.exists(A3):
+    g = json.load(open(A3)); N['gate_flagged'] = str(g['flagged']); N['gate_replaced'] = str(g['replaced'])
+    N['gate_recall'] = pct(g['flagged'] / E2['labels']['broken'])
 for ix in ('A', 'B'):
     for qt in ('QC', 'Q8', 'QC3'):
         for pol, r in E2[ix][qt].items():

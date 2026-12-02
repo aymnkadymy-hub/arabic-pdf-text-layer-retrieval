@@ -66,7 +66,7 @@ Book text is never stored in the result files: they hold page numbers, labels, r
 
 ## Versions
 
-PyMuPDF 2.0 (MuPDF 1.28.5), qalam 0.1.3, harfix 0.7.0, Tesseract 5.5.3 (October run) and 5.5.4 (November Arabic-only runs) with the 4.1.0 language models, Poppler pdftotext 26.11.0, pdfminer.six 20260107, Arctic-Embed-L 2.0. Random seed 20261028 for the study; 20261129 for the human-check and modern-OCR samples. Timings come from one laptop (Intel Core i7-12650H, one core): extraction is process CPU time of a cold whole-document run, OCR is elapsed time per page including rendering at 300 dpi.
+PyMuPDF 2.0 (MuPDF 1.28.5), qalam 0.1.3, harfix 0.7.0, Tesseract 5.5.3 (October run) and 5.5.4 (November Arabic-only runs) with the 4.1.0 language models, Poppler pdftotext 26.11.0, pdfminer.six 20260107, Arctic-Embed-L 2.0. Release references: qalam tag v0.1.3 (commit 9ce6cfb), harfix tag v0.7.0 (commit 3d9e237), PyMuPDF release 2.0, pdfminer.six release 20260107 (commit 9e1243c), Tesseract releases 5.5.3 (commit db0ec62) and 5.5.4 (commit 7e548e6), tessdata release 4.1.0. Random seed 20261028 for the study; 20261129 for the human-check and modern-OCR samples. Timings come from one laptop (Intel Core i7-12650H, one core): extraction is process CPU time of a cold whole-document run, OCR is elapsed time per page including rendering at 300 dpi. For a like-for-like comparison, `e1/results/e1_cost_bench.json` also holds the elapsed time of qalam on the same 38 pages as the OCR timing (document open, models loaded).
 
 ## Licence
 
