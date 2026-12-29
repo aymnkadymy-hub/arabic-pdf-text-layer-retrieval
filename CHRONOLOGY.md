@@ -1,22 +1,28 @@
-# Chronology of the study: what was fixed before what
+# Study chronology and public artifact history
 
-Every date below comes from a dated statement inside the document itself or from a commit in the authors' private version-control history. The private history is not public; this file lists its commit identifiers so that the authors can show them on request. **Independent verification:** the October dates are statements inside `preregistration/PREREG-E1.md` and are not backed by a commit; the November dates are backed by commits in the private history. This public repository was created later, with a single commit, so its own history does not prove these dates.
+The dates in the first table are **authors' statements in the released study-design documents**, not independently timestamped proof that the design preceded the experiment. The public repository's recorded history begins on 29 November 2026. Readers can inspect the released design and result files; the public commit history does not establish the timing of work before that first commit.
 
-| Date and time (local, 2026) | Event | Status of the analyses it governs | Evidence |
-|---|---|---|---|
-| 28 Oct, before 11:13 | PREREG-E1 written: wider check on 19 PDFs (labels, routers, policies, queries, BM25) | pre-registered | dated heading in PREREG-E1.md |
-| 28 Oct 11:13 to 15:00 | Addenda 1 to 6: extraction handling, cost benchmark (written after the retrieval results), dense repeat E1.D, human check E1.H, passage-level dense E1.E | addendum 3 (cost) is post hoc; the others precede their runs | dated headings in PREREG-E1.md |
-| 28 Oct 12:27 | E1 retrieval results written | | file time of e1/results/e1_results.json |
-| 29 Oct | Tesseract upgraded from 5.5.3 to 5.5.4 on the machine (language models unchanged, 4.1.0) | the October OCR used 5.5.3; the November Arabic-only OCR used 5.5.4 | system package log |
-| 27 Nov 02:20 | Addendum 7: page-aligned design E2, written after the October results were known, before any E2 run | pre-registered, but its thresholds were chosen with the wider check known | private commit ae9e635 |
-| 27 Nov 02:56 to 03:21 | E2 preliminary run (without pdfminer.six and Arabic-only OCR), then the full E2 run | confirmatory for the hypotheses of addendum 7 | private commit 79baa51 |
-| 27 Nov 11:13 | Addendum 8: dense test E3 and Arabic-only OCR on the wider check | pre-registered | private commit 20c5142 |
-| 27 Nov 14:10 | E3 dense results | confirmatory for the two dense hypotheses; routing policies under dense retrieval had no hypothesis | private commit 3844030 |
-| 27 Nov 15:37 | Addendum 9: passages, sign-flip test, OCR with neighbouring pages | pre-registered | private commit 270d31f |
-| 27 Nov 15:38 to 16:30 | E4 results | confirmatory for addendum 9 | private commit b5d7b88 |
-| 29 Nov | Audit analyses: rank metrics, work-level and leave-one-work-out results, alternative coverage definitions and thresholds (`audit/`) | exploratory, after all results were known | this repository |
-| 29 Nov | Human check E2.H: sample, instructions and analysis fixed before any label (`human_check/`, key hash in `key.sha256`) | pre-registered; not yet carried out | this repository |
-| 29 Nov | Modern-OCR test subset fixed before any run (`modern_ocr/`, hash in `ocr_subset.sha256`) | pre-registered; not yet carried out | this repository |
-| 2 Dec | Review round: count of pages the deployed gate flagged and replaced (`audit/a3_gate_replace.py`); like-for-like timing ratio computed from the stored cost benchmark; no new experiment run | exploratory, after all results were known | this repository |
+## Study sequence reported in the released documents
 
-Analyses that were tried and not reported in the paper: none known. The preliminary E2 run is superseded by the full run of the same design, and its results are kept in the authors' records.
+| Date reported in document (2026) | Design or analysis | Evidence and status |
+|---|---|---|
+| 28 October | E1: wider check on 19 PDFs | [E1 design](preregistration/PREREG-E1.md) says the initial design was written before router accuracy or retrieval results. Addenda 1–2 describe extraction and data handling; addendum 3 explicitly follows the retrieval results (cost analysis). Addenda 4–6 describe dense retrieval, a proposed human check and passage-level retrieval, respectively. See [stored E1 results](e1/results/). |
+| 27 November | E2: page-aligned comparison with publisher Word editions | [Addendum 7](preregistration/PREREG-ADDENDUM-7.md) states E1 results were already known and the E2 design preceded E2 retrieval. It also records which analyses and thresholds were planned with those earlier results in view. See [E2 results](e2/results/e2_results.json). |
+| 27 November | E3: page-aligned dense retrieval and Arabic-only OCR on the wider check | [Addendum 8](preregistration/PREREG-ADDENDUM-8.md) states E1 and E2 BM25 results were already known; it distinguishes the dense hypotheses from the exploratory clean-page comparison. See [dense results](e2/results/e3_dense.json) and [wider OCR results](e2/results/e3_wider_p7a.json). |
+| 27 November | E4: passages, work-level sign-flip test and OCR with neighbouring pages | [Addendum 9](preregistration/PREREG-ADDENDUM-9.md) states results through E3 were known before the new analyses. See [passage results](e2/results/e4_passages.json), [sign-flip results](e2/results/e4_signflip.json) and [hard-negative results](e2/results/e4_hard_ocr.json). |
+| 29 November | Additional audit and planned checks | The released [audit scripts and results](audit/) provide exploratory checks. The [human-check protocol](human_check/README.md) is dated 29 November and says no labels had been collected at preparation. The [modern OCR subset](modern_ocr/ocr_subset.json) and its [hash](modern_ocr/ocr_subset.sha256) are archived; they are not modern-OCR experimental results. Neither planned check has reported results in this repository at the baseline documented below. |
+
+The stored evidence supports inspection and recomputation of reported numerical results; it does not independently establish the pre-publication timing or exhaustiveness of all analyses. The label “pre-registered” in the released design documents denotes the authors' stated sequence, not independent verification by a public registration service.
+
+## Recorded public repository milestones
+
+These links refer only to commits in this public repository. Dates are the recorded public GitHub commit dates (UTC), not proof that all work happened on those dates.
+
+| Date (2026) | Public repository milestone | Public commit |
+|---|---|---|
+| 29 November | Initial recorded artifact: code, design documents, stored results and audit analyses | [f9d446a](https://github.com/aymnkadymy-hub/arabic-pdf-text-layer-retrieval/commit/f9d446aaf32de493b56c1633941fcbfce79796af) |
+| 29 November | Author-list documentation | [c2b18d4](https://github.com/aymnkadymy-hub/arabic-pdf-text-layer-retrieval/commit/c2b18d4ab4b254069baf02809f6b7a109ec3838f) |
+| 2 December | Gate flag and replacement count, like-for-like timing, pinned tool releases | [69252d5](https://github.com/aymnkadymy-hub/arabic-pdf-text-layer-retrieval/commit/69252d542fd8ebdb5603c4da9c78f80f491c6817) |
+| 18 December | Manuscript author order and corresponding-author designation aligned | [5fc7a35](https://github.com/aymnkadymy-hub/arabic-pdf-text-layer-retrieval/commit/5fc7a35feecfe58b1e68037bb9e49d831f7bdf71) |
+
+For the path from a question to its underlying files and numerical checks, see the [repository guide](README.md).
