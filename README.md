@@ -17,6 +17,8 @@ The public artifact separates **checking stored results** from **rerunning the e
 
 For orientation, the stored page-aligned study (E2) includes 512 sampled pages and 511 content-word (QC) queries. In index A, the recorded QC Hit@10 rates are 76.3% (plain text layer, P0), 98.8% (qalam, P1), 94.7% (always OCR, P7) and 96.1% (Arabic-only OCR, P7a). These are **retrieval hit rates**, not extraction accuracy or a result from a new run. The [stored E2 results](e2/results/e2_results.json) and [independent check](verification/independent_check.py) are the source and verification path.
 
+The central comparison covers six works, not 13 independent works. Index A was preregistered with 520 sampled policy pages plus 10,000 distractors; eight pages were excluded from the stored page-aligned analysis, leaving 512. Index B uses all 6,490 pages from those PDFs plus the same distractors. In index A, routed qalam (P2) ties plain qalam (P1) at 98.8% Hit@10. In index B, plain qalam reaches 98.4% and has 117 paired query wins and no losses against the plain text layer. These are collection-specific findings, not a claim that routing always helps. See the [E2 design](preregistration/PREREG-ADDENDUM-7.md) and [stored results](e2/results/e2_results.json).
+
 ## Contents
 
 | Folder | What it holds |
