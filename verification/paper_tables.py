@@ -1,17 +1,24 @@
+"""Table rows and number-bearing paragraphs from stored results via paper_numbers."""
 import collections
-"""Table rows and number-bearing paragraphs of the rewritten paper, from the result files via paper_numbers."""
-import json, os
+import json
+import os
 import paper_numbers as PN
 from paper_numbers import E2, E1, E1X, E1E, N, pct, signed, sci, ci, COLD, OCR_S
 
+def read_json(path):
+    """Read a stored UTF-8 result without leaving an open file handle."""
+    with open(path, encoding="utf-8") as result:
+        return json.load(result)
+
+
 BASE = PN.BASE
-ROUT = json.load(open(os.path.join(BASE, 'e2/results/e2_routers.json')))
-OCRX = json.load(open(os.path.join(BASE, 'e2/results/e2_ocr_latin.json'))) if os.path.exists(
+ROUT = read_json(os.path.join(BASE, 'e2/results/e2_routers.json'))
+OCRX = read_json(os.path.join(BASE, 'e2/results/e2_ocr_latin.json')) if os.path.exists(
     os.path.join(BASE, 'e2/results/e2_ocr_latin.json')) else None
 A = E2['A']['QC']
-BANDS = json.load(open(os.path.join(BASE, 'e2/results/e2_bands.json')))
-D1 = json.load(open(os.path.join(BASE, 'dense_diag/d1.json')))
-D2 = json.load(open(os.path.join(BASE, 'dense_diag/d2.json')))
+BANDS = read_json(os.path.join(BASE, 'e2/results/e2_bands.json'))
+D1 = read_json(os.path.join(BASE, 'dense_diag/d1.json'))
+D2 = read_json(os.path.join(BASE, 'dense_diag/d2.json'))
 WORKS = [('abduh', 'W1, annotated edition (3)'), ('nahj-subhi', 'W2, vowelled edition (1)'),
          ('hikam-sharh', 'W3 (1)'), ('rawaei', 'W4 (1)'), ('tuhfat-alalim', 'W5 (2)'),
          ('tustari-bahj', 'W6, commentary (5)')]
@@ -37,8 +44,8 @@ LAB = {k: f'{s} {l}' for k, s, l, _ in POL}
 
 def excl_sentence():
     f = os.path.join(BASE, 'e2/results', 'e2_excl8' + ('_prelim' if PN.PRELIM else '') + '.json')
-    x = json.load(open(f)); h = x['hits']
-    v = json.load(open(os.path.join(BASE, 'e2/results/e2_vowel.json')))
+    x = read_json(f); h = x['hits']
+    v = read_json(os.path.join(BASE, 'e2/results/e2_vowel.json'))
     return (f'In an exploratory look, these {x["n"]} pages all belong to W6, and {v["n_heavy"]} of them are heavily vowelled ({v["heavy_min"]:.2f} '
             f'to {v["heavy_max"]:.2f} diacritics per letter on the Word page, against a median of {v["median_all"]:.2f}). '
             'No candidate text matched them well, and they hold most of '
@@ -191,7 +198,7 @@ WN = {'abduh': 'W1', 'nahj-subhi': 'W2', 'hikam-sharh': 'W3', 'rawaei': 'W4', 't
 
 def dense_e3_paragraph():
     f = os.path.join(BASE, 'e2/results/e3_dense.json')
-    d = json.load(open(f)); r = d['retrieval']
+    d = read_json(f); r = d['retrieval']
     h = lambda p: pct(r[p]['hit10'])
     v0 = r['P1_qalam']['vs_P0_trust']; btw = v0['works_better_tied_worse']
     s = ('BM25 ignores word order, so the page-aligned test was repeated with a dense retriever, specified before it '
@@ -235,7 +242,7 @@ def dense_e3_paragraph():
 
 
 def signflip_sentence():
-    s = json.load(open(os.path.join(BASE, 'e2/results/e4_signflip.json')))
+    s = read_json(os.path.join(BASE, 'e2/results/e4_signflip.json'))
     ps = sorted({v['p'] for v in s.values()})
     return ('A test at the level of works, an exact sign-flip test on the six per-work differences, cannot reach the '
             f'usual threshold here: with several works tied, its p-values were {" and ".join(f"{p:.3f}" for p in ps)} '
@@ -244,7 +251,7 @@ def signflip_sentence():
 
 
 def passage_paragraph():
-    e = json.load(open(os.path.join(BASE, 'e2/results/e4_passages.json')))
+    e = read_json(os.path.join(BASE, 'e2/results/e4_passages.json'))
     a, b, hp = e['A']['QC'], e['B']['QC'], e['hypothesis_P']
     allw = all(v == 6 for v in hp['works_P1_ge'].values())
     return ('RAG systems index passages rather than pages, so the BM25 test was repeated with 80-word passages, '
@@ -261,7 +268,7 @@ def passage_paragraph():
 def hard_ocr_sentence():
     f = os.path.join(BASE, 'e2/results/e4_hard_ocr.json')
     if not os.path.exists(f): return ''
-    h = json.load(open(f)); q = h['QC']
+    h = read_json(f); q = h['QC']
     return ('To give OCR the same hard negatives, the pages just before and after each sampled page were also '
             f'run through Arabic-only OCR, and an index of the {h["n_index_pages"]:,} pages was built for each policy. '
             f'qalam found {pct(q["P1_qalam"]["hit10"])}%, Arabic-only OCR {pct(q["P7a_ocr_ara"]["hit10"])}%, the layer '
@@ -286,7 +293,7 @@ def wider_paragraph():
 
 
 def wider_p7a():
-    w = json.load(open(os.path.join(BASE, 'e2/results/e3_wider_p7a.json')))
+    w = read_json(os.path.join(BASE, 'e2/results/e3_wider_p7a.json'))
     c, s = w['QC'], w['Q8']
     b = c['P1_vs_P7a_works_better_tied_worse']
     return (f'Arabic-only OCR, run on all 760 pages, found {pct(c["P7a"])}% here against {pct(c["P7"])}% for the '
